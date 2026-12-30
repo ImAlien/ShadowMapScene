@@ -15,7 +15,9 @@
 
 Shadow Lab 是一个用 **Three.js、WebGL 2 和 GLSL** 搭建的实时阴影实验场。拖动白线，让两种算法先后画出同一块石阶。镜头、几何和阳光都保持一致，你能看清阴影从哪儿开始变软，也能看清为了柔和的边缘牺牲了多少细节。
 
-**下载后直接双击 `ShadowLab.html`**，用支持 WebGL 2 的浏览器打开。模型、纹理、着色器和预烘焙数据都在文件里，可以断网运行。下载[整个仓库](https://github.com/ImAlien/ShadowMapScene/archive/refs/heads/master.zip)后，解压并双击根目录的 `index.html` 也可以。
+**右键点击顶部的「下载离线版」，选择「链接另存为」**，保存为 `ShadowLab.html`，然后双击打开。如果浏览器直接显示源码，按 `Ctrl + S` 保存，保留 `.html` 扩展名。
+
+模型、纹理、着色器和预烘焙数据都在文件里，有支持 WebGL 2 的浏览器就能断网运行。也可以[下载整个仓库的 ZIP 包](https://github.com/ImAlien/ShadowMapScene/archive/refs/heads/master.zip)，解压后双击根目录的 `index.html`。
 
 ## 从一条檐口开始
 
