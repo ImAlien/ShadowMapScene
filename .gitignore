@@ -1,0 +1,6 @@
+node_modules/
+dist/*
+!dist/ShadowLab.html
+.work/
+__pycache__/
+*.pyc

@@ -1,0 +1,20 @@
+{
+  "name": "courtyard-shadow-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "node scripts/build.js",
+    "geometry": "node scripts/geometry.js",
+    "test": "node --test scripts/cascades.test.js && node scripts/test.js"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright-core": "1.56.1",
+    "vite": "7.2.2"
+  }
+}
